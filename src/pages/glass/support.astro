@@ -1,0 +1,46 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GlassNav from '../../components/glass/GlassNav.astro';
+import GlassSection from '../../components/glass/GlassSection.astro';
+const email = 'apps@rnjohn.com';
+---
+
+<Layout title="Glass: Water Tracker | Support">
+  <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Glass Support</h1>
+  <GlassNav />
+
+  <GlassSection>
+    <p>
+      Questions, problems or ideas? Write to
+      <a href={`mailto:${email}`} class="underline font-bold">{email}</a>.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="My total doesn't match another app">
+    <p>
+      Glass adds up every water entry in Apple Health, including drinks logged by other apps.
+      Make sure Glass may read water data: Health app → your profile → Apps → Glass.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="I don't get reminders">
+    <p>
+      Turn on reminders in Glass → Settings → Reminders, and allow notifications for Glass in the
+      Settings app. Reminders stop for the day once you reach your goal, unless "Remind After Goal"
+      is on.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="I can't change or delete a drink">
+    <p>
+      Glass can only change drinks it logged itself. Drinks from other apps can be changed in the
+      Health app.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="My Apple Watch shows different settings">
+    <p>
+      Open Glass on your iPhone once: it sends your goal, units and cups to your Apple Watch.
+    </p>
+  </GlassSection>
+</Layout>

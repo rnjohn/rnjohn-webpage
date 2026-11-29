@@ -1,0 +1,74 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GlassNav from '../../components/glass/GlassNav.astro';
+import GlassSection from '../../components/glass/GlassSection.astro';
+const email = 'apps@rnjohn.com';
+---
+
+<Layout title="Glass: Water Tracker | Privacy Policy">
+  <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-2">Glass Privacy Policy</h1>
+  <p class="font-light text-sm sm:text-base md:text-lg mb-4">Effective 29 November 2026</p>
+  <GlassNav />
+
+  <GlassSection>
+    <p>
+      <strong class="font-bold">In short:</strong> Glass: Water Tracker does not collect, store or
+      share any personal data. Everything you log stays on your devices and in Apple Health. There
+      are no accounts, ads, analytics or tracking.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="Apple Health">
+    <p>
+      With your permission, Glass saves each drink you log to Apple Health and reads the water
+      entries in Apple Health to show your progress, including water logged by other apps. Health
+      data is used only for these purposes inside the app. It is never sent to the developer or to
+      anyone else, and it is never used for advertising. You can change or remove this access at
+      any time in the Health app or in Settings → Privacy &amp; Security → Health.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="Settings">
+    <p>
+      Your settings (daily goal, units, cup sizes, custom cups and reminder times) are stored only
+      on your devices. If you use Apple Watch, your iPhone sends these settings directly to your
+      paired Apple Watch.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="Reminders">
+    <p>
+      Reminders are notifications scheduled on your iPhone. They are created and shown on the
+      device and are not sent through any server.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="Goal estimate">
+    <p>
+      The optional goal estimate uses the answers you enter on the spot to suggest a daily goal.
+      The answers are not saved; only the goal you choose is kept.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="Widgets, Siri and Shortcuts">
+    <p>
+      Widgets, the Control Center control, Siri and Shortcuts work on your devices with the same
+      data as the app. Glass does not send anything to the developer through them.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="Children">
+    <p>Glass does not collect data from anyone, including children.</p>
+  </GlassSection>
+
+  <GlassSection title="Changes">
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+  </GlassSection>
+
+  <GlassSection title="Contact">
+    <p>
+      Questions about privacy:
+      <a href={`mailto:${email}`} class="underline font-bold">{email}</a>
+    </p>
+  </GlassSection>
+</Layout>
