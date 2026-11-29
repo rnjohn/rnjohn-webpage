@@ -1,0 +1,66 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const email = 'apps@rnjohn.com';
+---
+
+<Layout title="Glass | Privacy Policy">
+  <section class="py-3 max-w-4xl font-light text-base sm:text-lg md:text-xl">
+    <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold">Glass: Privacy Policy</h1>
+    <p class="mt-2 text-sm sm:text-base">Last updated: November 29, 2026</p>
+
+    <p class="my-5">
+      <a href="/glass" class="underline font-bold">Glass</a> is a water reminder app for iPhone and Apple Watch.
+      The short version: <strong class="font-bold">Glass doesn't collect any data.</strong> Everything stays on
+      your devices and in your Apple Health. There are no accounts, no ads, no analytics and no tracking.
+    </p>
+
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mt-8 mb-3">Apple Health</h2>
+    <p>
+      With your permission, Glass saves the water you log to Apple Health and reads your water entries from it,
+      including water logged by other apps. This data stays in Apple Health on your devices and is synced by
+      Apple between your iPhone and Apple Watch. Glass never sends it to us or to anyone else, and never uses it
+      for advertising or marketing. You can change or remove access at any time in the Settings app under
+      Health → Data Access &amp; Devices → Glass.
+    </p>
+
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mt-8 mb-3">Settings</h2>
+    <p>
+      Your daily goal, units, cup sizes and reminder settings are stored on your iPhone. They are sent directly
+      to your paired Apple Watch so both show the same values, and to Glass's widgets on the same device. They
+      never leave your devices.
+    </p>
+
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mt-8 mb-3">Goal estimate</h2>
+    <p>
+      If you use "Estimate My Goal", the answers you give (such as weight or activity level) are used only to
+      calculate a suggestion on your device. They are not stored and not read from Health. Only the goal you
+      choose is saved.
+    </p>
+
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mt-8 mb-3">Reminders, widgets and Siri</h2>
+    <p>
+      Reminders are local notifications scheduled on your iPhone; no server is involved. Widgets, the Control
+      Center control and Siri or Shortcuts actions run on your device and use the same local data.
+    </p>
+
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mt-8 mb-3">Third parties</h2>
+    <p>
+      Glass contains no third-party code for analytics, advertising or crash reporting. If you share crash
+      reports with developers in your device settings, Apple may provide anonymous crash information as
+      described in Apple's own privacy policy.
+    </p>
+
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mt-8 mb-3">Children</h2>
+    <p>Glass collects no data from anyone, including children.</p>
+
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mt-8 mb-3">Changes</h2>
+    <p>
+      If this policy changes, the new version will be posted on this page with a new date.
+    </p>
+
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mt-8 mb-3">Contact</h2>
+    <p>
+      Questions about privacy? Write to <a href={`mailto:${email}`} class="underline">{email}</a>.
+    </p>
+  </section>
+</Layout>

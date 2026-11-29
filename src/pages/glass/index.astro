@@ -1,0 +1,54 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const email = 'apps@rnjohn.com';
+const faqs = [
+  {
+    q: 'How do reminders work?',
+    a: 'Glass reminds you at the interval you choose, only between the From and To times in Settings → Reminders. Each drink resets the timer. Once you reach your daily goal, reminders stop for the day, unless you turn on "Remind After Goal".',
+  },
+  {
+    q: "I'm not getting reminders.",
+    a: 'Check that Reminders is on in Glass\'s Settings, and that notifications for Glass are allowed in the Settings app under Notifications → Glass. Focus modes can also hold notifications back.',
+  },
+  {
+    q: 'Why can\'t I edit or delete some drinks?',
+    a: 'Apple Health only lets an app change entries it created. Drinks logged by other apps can be edited or deleted in the Health app.',
+  },
+  {
+    q: 'How do I give Glass access to Apple Health again?',
+    a: 'Open the Settings app and go to Health → Data Access & Devices → Glass, then turn on the water permissions.',
+  },
+  {
+    q: 'How do I choose which cup a widget or the Control Center button logs?',
+    a: 'Long-press the widget and choose Edit Widget. For the Control Center control, choose the cup when you add or edit "Log Water".',
+  },
+  {
+    q: 'How do I get Glass on my Apple Watch?',
+    a: 'Open the Watch app on your iPhone, go to My Watch, scroll to Available Apps and tap Install next to Glass.',
+  },
+];
+---
+
+<Layout title="Glass | Support">
+  <section class="py-3 max-w-4xl font-light text-base sm:text-lg md:text-xl">
+    <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold">Glass: Water Tracker</h1>
+
+    <p class="my-5">
+      A simple water reminder for iPhone and Apple Watch that keeps everything in Apple Health.
+      No ads, no accounts, no tracking.
+    </p>
+
+    <p class="my-5">
+      Need help or have an idea? Write to <a href={`mailto:${email}`} class="underline font-bold">{email}</a>.
+      You can also read the <a href="/glass/privacy" class="underline">privacy policy</a>.
+    </p>
+
+    <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mt-8 mb-3">Frequently asked questions</h2>
+    {faqs.map(({ q, a }) => (
+      <p class="my-5">
+        <span class="font-bold">{q}</span><br />
+        {a}
+      </p>
+    ))}
+  </section>
+</Layout>
