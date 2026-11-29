@@ -1,0 +1,29 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GlassNav from '../../components/glass/GlassNav.astro';
+import GlassSection from '../../components/glass/GlassSection.astro';
+---
+
+<Layout title="Glass: Water Tracker">
+  <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Glass: Water Tracker</h1>
+  <GlassNav />
+
+  <GlassSection>
+    <p>
+      Glass is a simple water reminder for iPhone and Apple Watch. Log a glass with one tap,
+      get gentle reminders during the day, and keep everything in Apple Health. No ads, no
+      accounts and no tracking.
+    </p>
+  </GlassSection>
+
+  <GlassSection title="What it does">
+    <ul class="list-disc list-inside">
+      <li>A daily goal with a progress ring, and quick buttons for your usual cups.</li>
+      <li>Your own cups with a name, an icon and an amount.</li>
+      <li>Reminders inside your waking hours that stop once you reach your goal.</li>
+      <li>Apple Watch app, complications, widgets, Control Center and Siri.</li>
+      <li>History with a weekly and monthly chart.</li>
+      <li>Every drink is saved to Apple Health, so it matches your other health apps.</li>
+    </ul>
+  </GlassSection>
+</Layout>
