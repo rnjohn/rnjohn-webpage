@@ -1,0 +1,9 @@
+---
+// A titled block of text on the Sudoku pages, styled like the sections on /projects.
+const { title } = Astro.props;
+---
+
+<section class="py-3 max-w-4xl font-light text-base sm:text-lg md:text-xl">
+  {title && <h2 class="text-xl sm:text-2xl md:text-3xl font-bold mb-3">{title}</h2>}
+  <slot />
+</section>

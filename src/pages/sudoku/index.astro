@@ -1,0 +1,28 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SudokuNav from '../../components/sudoku/SudokuNav.astro';
+import SudokuSection from '../../components/sudoku/SudokuSection.astro';
+---
+
+<Layout title="Sudoku – Simple & Ad-Free">
+  <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Sudoku – Simple &amp; Ad-Free</h1>
+  <SudokuNav />
+
+  <SudokuSection>
+    <p>
+      A clean Sudoku for iPhone that looks and feels like it was made by Apple. No ads, no
+      accounts, no tracking, no in-app purchases. Just the puzzle.
+    </p>
+  </SudokuSection>
+
+  <SudokuSection title="What it does">
+    <ul class="list-disc list-inside">
+      <li>Four difficulty levels, from Easy to Expert, with a new puzzle every time.</li>
+      <li>Pencil notes that clear themselves as you fill in the grid.</li>
+      <li>Undo, redo, erase and hints.</li>
+      <li>An optional mistake limit, and highlighting you can turn on or off.</li>
+      <li>Daily streaks, best times and a history of every game.</li>
+      <li>Dark Mode, and your game is saved after every move.</li>
+    </ul>
+  </SudokuSection>
+</Layout>
