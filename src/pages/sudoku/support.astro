@@ -1,0 +1,46 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SudokuNav from '../../components/sudoku/SudokuNav.astro';
+import SudokuSection from '../../components/sudoku/SudokuSection.astro';
+const email = 'apps@rnjohn.com';
+---
+
+<Layout title="Sudoku – Simple & Ad-Free | Support">
+  <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Sudoku Support</h1>
+  <SudokuNav />
+
+  <SudokuSection>
+    <p>
+      Questions, problems or ideas? Write to
+      <a href={`mailto:${email}`} class="underline font-bold">{email}</a>.
+    </p>
+  </SudokuSection>
+
+  <SudokuSection title="How do I enter a number?">
+    <p>
+      Tap a cell, then a number. Or tap a number first, then the cell. Turn on Notes (the pencil)
+      to add pencil marks instead.
+    </p>
+  </SudokuSection>
+
+  <SudokuSection title="Why did my game end?">
+    <p>
+      The mistake limit is on by default and allows 3 mistakes. You can change the number or turn
+      the limit off in Settings (the gear on the home screen). After a lost game you can try the
+      same puzzle again.
+    </p>
+  </SudokuSection>
+
+  <SudokuSection title="How do streaks work?">
+    <p>
+      Your streak counts the days in a row on which you solved at least one puzzle. It stays alive
+      until the end of today, so solve one today to keep it going.
+    </p>
+  </SudokuSection>
+
+  <SudokuSection title="Can I delete a game from my history?">
+    <p>
+      Yes. Swipe left on it in History. Your best times update to match.
+    </p>
+  </SudokuSection>
+</Layout>

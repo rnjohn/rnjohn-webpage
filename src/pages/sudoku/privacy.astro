@@ -1,0 +1,43 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SudokuNav from '../../components/sudoku/SudokuNav.astro';
+import SudokuSection from '../../components/sudoku/SudokuSection.astro';
+const email = 'apps@rnjohn.com';
+---
+
+<Layout title="Sudoku – Simple & Ad-Free | Privacy Policy">
+  <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-2">Sudoku Privacy Policy</h1>
+  <p class="font-light text-sm sm:text-base md:text-lg mb-4">Effective 10 December 2026</p>
+  <SudokuNav />
+
+  <SudokuSection>
+    <p>
+      <strong class="font-bold">In short:</strong> Sudoku – Simple &amp; Ad-Free does not collect,
+      store or share any personal data. There are no accounts, ads, analytics or tracking, and the
+      app does not connect to the internet.
+    </p>
+  </SudokuSection>
+
+  <SudokuSection title="Your games and settings">
+    <p>
+      Your current game, your game history (dates, times, mistakes and hints) and your settings
+      are saved only on your iPhone. They are never sent to the developer or to anyone else.
+      Deleting the app deletes them.
+    </p>
+  </SudokuSection>
+
+  <SudokuSection title="Children">
+    <p>Sudoku does not collect data from anyone, including children.</p>
+  </SudokuSection>
+
+  <SudokuSection title="Changes">
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+  </SudokuSection>
+
+  <SudokuSection title="Contact">
+    <p>
+      Questions about privacy:
+      <a href={`mailto:${email}`} class="underline font-bold">{email}</a>
+    </p>
+  </SudokuSection>
+</Layout>
